@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+
 # Development status and visual guide
 
 Updated **18 November 2026**. The latest release is 1.0.0, the first with a [compatibility promise](compatibility.md); `main` is 1.1.0-SNAPSHOT and unreleased, and the entries below dated after 20 October describe `main`, not a published version.
